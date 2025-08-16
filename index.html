@@ -1,0 +1,1959 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <!-- Start of HubSpot Embed Code -->
+<script type="text/javascript" id="hs-script-loader" async defer src="//js-na1.hs-scripts.com/243596963.js"></script>
+<!-- End of HubSpot Embed Code -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Tech Solutions</title>
+  <meta name="description" content="NexusAI builds enterprise-grade AI solutions: automation, analytics, chatbots, and AI-driven growth for modern businesses." />
+  <meta name="theme-color" content="#0a0e23" />
+  
+  <!-- Preload critical resources -->
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" as="style" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  
+  <!-- Favicon with dark/light mode support -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='1'%3E%3Cstop stop-color='%2300f7ff'/%3E%3Cstop stop-color='%239d00ff' offset='1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%230a0e23'/%3E%3Cpath d='M18 42c-2-12 6-22 17-22 9 0 11 7 11 10 0 9-6 14-13 14-4 0-8-2-10-5l-4 3c3 5 9 8 14 8 11 0 19-8 19-20 0-8-6-16-16-16-14 0-24 13-18 28l4-0.9z' fill='url(%23g)'/%3E%3C/svg%3E" />
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  
+  <!-- Critical CSS (inlined for performance) -->
+  <style>
+    /* =========================================
+       Root Theme & Base Styles
+    ========================================== */
+    :root {
+      --deep-blue: #0a0e23;
+      --deep-blue-light: #12173a;
+      --neon-cyan: #00f7ff;
+      --electric-purple: #9d00ff;
+      --glass: rgba(255, 255, 255, 0.06);
+      --glass-heavy: rgba(10, 14, 35, 0.85);
+      --ink-1: rgba(255, 255, 255, 0.96);
+      --ink-2: rgba(255, 255, 255, 0.78);
+      --ink-3: rgba(255, 255, 255, 0.56);
+      --stroke: rgba(255, 255, 255, 0.12);
+      --stroke-heavy: rgba(255, 255, 255, 0.2);
+      --glow-cyan: 0 0 24px rgba(0, 247, 255, 0.45);
+      --glow-purple: 0 0 24px rgba(157, 0, 255, 0.45);
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 22px;
+      --radius-2xl: 28px;
+      --shadow-soft: 0 16px 48px rgba(0, 0, 0, 0.25);
+      --shadow-hard: 0 8px 24px rgba(0, 0, 0, 0.35);
+      --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* Dark mode preference */
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --deep-blue: #0a0e23;
+        --ink-1: rgba(255, 255, 255, 0.96);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(1200px 600px at 10% -10%, rgba(157,0,255,0.15), transparent 60%),
+                  radial-gradient(900px 500px at 110% 10%, rgba(0,247,255,0.12), transparent 55%),
+                  var(--deep-blue);
+      color: var(--ink-1);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Typography */
+    h1, h2, h3, h4, h5, h6 {
+      font-weight: 700;
+      line-height: 1.2;
+      margin: 0 0 0.5em;
+    }
+
+    p {
+      margin: 0 0 1em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: color var(--transition);
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+      height: auto;
+    }
+
+    ::selection {
+      background: rgba(0,247,255,0.25);
+      color: white;
+    }
+
+    /* Accessibility */
+    .visually-hidden {
+      position: absolute !important;
+      height: 1px;
+      width: 1px;
+      overflow: hidden;
+      clip: rect(1px, 1px, 1px, 1px);
+      white-space: nowrap;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      z-index: 10000;
+      background: #111432;
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: var(--radius-md);
+      transition: transform 0.2s ease;
+    }
+
+    .skip-link:focus {
+      left: 16px;
+      top: 16px;
+      outline: 2px solid var(--neon-cyan);
+      transform: translateY(0);
+    }
+
+    /* Layout Utilities */
+    .wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      width: 100%;
+    }
+
+    .section {
+      padding: 100px 0;
+      position: relative;
+    }
+
+    .grid {
+      display: grid;
+      gap: 24px;
+    }
+
+    .flex {
+      display: flex;
+      gap: 16px;
+    }
+
+    /* Buttons & Interactive Elements */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-weight: 600;
+      text-align: center;
+      cursor: pointer;
+      transition: all var(--transition);
+      border: 1px solid transparent;
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .btn-primary {
+      background: linear-gradient(45deg, var(--neon-cyan), var(--electric-purple));
+      color: var(--deep-blue);
+      box-shadow: var(--glow-purple);
+    }
+
+    .btn-primary:hover {
+      box-shadow: 0 0 0 4px rgba(157,0,255,0.12), 0 0 0 8px rgba(0,247,255,0.12);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: rgba(255,255,255,0.04);
+      color: var(--ink-1);
+      border-color: var(--stroke);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--neon-cyan);
+      box-shadow: var(--glow-cyan);
+      transform: translateY(-2px);
+    }
+
+    /* Cards */
+    .card {
+      background: var(--glass);
+      border: 1px solid var(--stroke);
+      border-radius: var(--radius-2xl);
+      padding: 28px;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hard);
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: -2px;
+      z-index: -1;
+      border-radius: calc(var(--radius-2xl) + 2px);
+      background: linear-gradient(45deg, rgba(0,247,255,0.25), rgba(157,0,255,0.25));
+      filter: blur(20px);
+      opacity: 0;
+      transition: opacity var(--transition);
+    }
+
+    .card:hover::before {
+      opacity: 1;
+    }
+
+    /* Header Styles */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      transition: background 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .site-header .bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      width: 34px;
+      height: 34px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--neon-cyan), var(--electric-purple));
+      box-shadow: var(--glow-cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: var(--deep-blue);
+    }
+
+    .brand-name {
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      font-size: 1.1rem;
+      background: linear-gradient(90deg, var(--neon-cyan), white);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* Navigation */
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav a {
+      color: var(--ink-2);
+      font-weight: 500;
+      position: relative;
+      padding: 8px 0;
+    }
+
+    .nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--neon-cyan), var(--electric-purple));
+      transition: width var(--transition);
+    }
+
+    .nav a:hover {
+      color: var(--ink-1);
+    }
+
+    .nav a:hover::after {
+      width: 100%;
+    }
+
+    /* Mobile Navigation */
+.hamburger {
+  display: none;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--neon-cyan);
+  background: var(--glass);
+  place-items: center;
+  cursor: pointer;
+  z-index: 1001;
+  position: relative;
+  color: var(--ink-1); /* Taaki currentColor bhi same ho */
+}
+
+.hamburger span {
+  width: 20px;
+  height: 2px;
+  background: var(--ink-1);
+  position: relative;
+  display: block;
+  transition: transform var(--transition);
+}
+
+.hamburger span::before,
+.hamburger span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--ink-1); /* currentColor hata diya aur same variable use kiya */
+  transition: transform var(--transition);
+}
+
+.hamburger span::before {
+  top: -6px;
+}
+
+.hamburger span::after {
+  top: 6px;
+}
+
+    .mobile-panel {
+      position: fixed;
+      inset: 0;
+      background: rgba(10,14,35,0.7);
+      backdrop-filter: blur(8px);
+      display: none;
+      z-index: 999;
+    }
+
+    .mobile-sheet {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: min(86%, 380px);
+      height: 100%;
+      background: var(--deep-blue-light);
+      box-shadow: -20px 0 60px rgba(0,0,0,0.45);
+      border-left: 1px solid var(--stroke);
+      transform: translateX(100%);
+      transition: transform 0.35s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .mobile-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--stroke);
+    }
+
+    .mobile-nav {
+      display: grid;
+      padding: 12px 20px;
+      gap: 8px;
+    }
+
+    .mobile-nav a {
+      padding: 14px 12px;
+      border-radius: var(--radius-md);
+      color: var(--ink-1);
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--stroke);
+      transition: all var(--transition);
+    }
+
+    .mobile-nav a:hover {
+      border-color: var(--neon-cyan);
+      background: rgba(0, 247, 255, 0.05);
+    }
+
+    /* Hero Section */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 120px 24px 80px;
+  overflow: hidden;
+}
+
+.hero-inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+  width: 100%;
+}
+
+.hero h1 {
+  text-align: center;
+  width: 100%;
+  max-width: 800px;
+  margin: 16px auto;
+  font-size: clamp(2.2rem, 5vw, 4.2rem);
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  background: linear-gradient(90deg, var(--neon-cyan), var(--electric-purple));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 0 transparent;
+}
+    .eyebrow {
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+      padding: 8px 14px;
+      border: 1px solid var(--stroke);
+      border-radius: 999px;
+      background: var(--glass);
+      backdrop-filter: blur(10px);
+      color: var(--ink-2);
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .eyebrow .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--neon-cyan), var(--electric-purple));
+      box-shadow: var(--glow-cyan);
+    }
+
+    .hero p {
+      font-size: clamp(1.05rem, 2vw, 1.25rem);
+      color: var(--ink-2);
+      margin: 0 auto 28px;
+      max-width: 760px;
+    }
+
+    .cta-row {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 32px;
+    }
+
+    .scroll-indicator {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+      color: var(--ink-3);
+      font-weight: 500;
+      animation: bounce 2s infinite;
+    }
+
+    .scroll-indicator .line {
+      width: 2px;
+      height: 46px;
+      margin: 8px auto 0;
+      background: linear-gradient(to bottom, var(--neon-cyan), transparent);
+    }
+
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% {transform: translateY(0) translateX(-50%);}
+      40% {transform: translateY(-10px) translateX(-50%);}
+      60% {transform: translateY(-5px) translateX(-50%);}
+    }
+
+    /* Trust Bar */
+    .trust {
+      padding: 44px 0;
+      border-top: 1px solid var(--stroke);
+      border-bottom: 1px solid var(--stroke);
+      background: rgba(255,255,255,0.02);
+    }
+
+    .trust-inner {
+      display: grid;
+      gap: 22px;
+    }
+
+    .trust h3 {
+      text-align: center;
+      color: var(--ink-3);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.86rem;
+    }
+
+    .logos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 24px;
+      align-items: center;
+      opacity: 0.9;
+    }
+
+  
+
+    /* Section Titles */
+    .section-title {
+      text-align: center;
+      font-size: clamp(1.7rem, 3.4vw, 2.4rem);
+      margin-bottom: 14px;
+      font-weight: 700;
+      background: linear-gradient(90deg, var(--neon-cyan), white);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .section-lead {
+      text-align: center;
+      color: var(--ink-2);
+      max-width: 780px;
+      margin: 0 auto 36px;
+      font-size: clamp(1rem, 2vw, 1.1rem);
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .service-card .icon {
+      font-size: 32px;
+      margin-bottom: 14px;
+      color: var(--neon-cyan);
+    }
+
+    .service-card h3 {
+      margin: 6px 0 10px;
+      font-size: 1.3rem;
+      letter-spacing: 0.2px;
+    }
+
+    .service-card p {
+      color: var(--ink-2);
+      margin-bottom: 16px;
+      flex-grow: 1;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--stroke);
+      background: rgba(255,255,255,0.04);
+      color: var(--ink-2);
+      font-size: 0.9rem;
+      transition: all var(--transition);
+    }
+
+    .service-card:hover .chip {
+      border-color: var(--neon-cyan);
+      background: rgba(0, 247, 255, 0.1);
+    }
+
+    .btn-inline {
+      margin-top: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--neon-cyan);
+      font-weight: 600;
+      transition: all var(--transition);
+    }
+
+    .btn-inline:hover {
+      gap: 12px;
+    }
+
+    /* Comparison Section */
+    .compare {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .pane {
+      background: var(--glass);
+      border: 1px solid var(--stroke);
+      border-radius: var(--radius-2xl);
+      padding: 28px;
+      text-align: center;
+      transition: all var(--transition);
+    }
+
+    .pane:hover {
+      transform: translateY(-5px);
+    }
+
+    .pane h4 {
+      margin: 10px 0 6px;
+      font-size: 1.25rem;
+    }
+
+    .pane p {
+      color: var(--ink-2);
+    }
+
+    .pane.bad {
+      border-color: rgba(255, 77, 77, 0.35);
+    }
+
+    .pane.good {
+      border-color: rgba(0, 247, 255, 0.35);
+    }
+
+    .compare-graphic {
+      height: 180px;
+      margin-bottom: 12px;
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+
+    /* Process Timeline */
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+      margin-top: 10px;
+    }
+
+    .step {
+      min-height: 180px;
+      background: var(--glass);
+      border: 1px solid var(--stroke);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      position: relative;
+      transition: all var(--transition);
+    }
+
+    .step:hover {
+      transform: translateY(-5px);
+      border-color: var(--neon-cyan);
+    }
+
+    .step .num {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--neon-cyan), var(--electric-purple));
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      color: var(--deep-blue);
+    }
+
+    .step h5 {
+      margin: 12px 0 6px;
+      font-size: 1.1rem;
+    }
+
+    .step p {
+      color: var(--ink-2);
+      font-size: 0.98rem;
+    }
+
+    /* Case Studies */
+    .cases {
+      overflow: hidden;
+      border-radius: var(--radius-2xl);
+      border: 1px solid var(--stroke);
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.015));
+    }
+
+    .cases-track {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(280px, 1fr));
+      gap: 0;
+      transition: transform 0.6s ease;
+    }
+
+    .case {
+      padding: 26px;
+      border-right: 1px solid var(--stroke);
+      min-height: 240px;
+      transition: all var(--transition);
+    }
+
+    .case:hover {
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .case:last-child {
+      border-right: 0;
+    }
+
+    .case h6 {
+      margin: 8px 0 8px;
+      font-size: 1.1rem;
+    }
+
+    .case p {
+      color: var(--ink-2);
+      font-size: 0.98rem;
+    }
+
+    .cases-controls {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+      margin-top: 24px;
+    }
+
+    .btn-ghost {
+      border: 1px solid var(--stroke);
+      background: var(--glass);
+      padding: 10px 12px;
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--neon-cyan);
+      color: var(--neon-cyan);
+    }
+
+    /* Pricing */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-top: 18px;
+    }
+
+    .price-card {
+      border-radius: var(--radius-2xl);
+      background: var(--glass);
+      border: 1px solid var(--stroke);
+      padding: 24px;
+      position: relative;
+      overflow: hidden;
+      transition: all var(--transition);
+    }
+
+    .price-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hard);
+    }
+
+    .price-card .badge {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      font-size: 0.78rem;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--stroke);
+      background: rgba(255,255,255,0.04);
+    }
+
+    .price {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 6px 0 16px;
+    }
+
+    .features {
+      display: grid;
+      gap: 12px;
+      color: var(--ink-2);
+      margin-bottom: 24px;
+    }
+
+    .features li {
+      display: grid;
+      grid-template-columns: 18px 1fr;
+      gap: 10px;
+      align-items: start;
+    }
+
+    /* FAQ */
+    .faq {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .qa {
+      border: 1px solid var(--stroke);
+      background: var(--glass);
+      border-radius: var(--radius-md);
+      margin-bottom: 12px;
+      overflow: hidden;
+      transition: all var(--transition);
+    }
+
+    .qa:hover {
+      border-color: var(--stroke-heavy);
+    }
+
+    .qa button {
+      width: 100%;
+      text-align: left;
+      padding: 16px;
+      background: transparent;
+      border: 0;
+      color: var(--ink-1);
+      font-weight: 600;
+      display: grid;
+      grid-template-columns: 1fr 24px;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .qa .answer {
+      display: none;
+      padding: 0 16px 16px;
+      color: var(--ink-2);
+    }
+
+    .qa.active .answer {
+      display: block;
+    }
+
+    .qa button span {
+      text-align: right;
+      transition: transform var(--transition);
+    }
+
+    .qa.active button span {
+      transform: rotate(45deg);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .contact-info {
+      background: var(--glass);
+      border: 1px solid var(--stroke);
+      border-radius: var(--radius-2xl);
+      padding: 24px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .contact-form {
+      background: var(--glass);
+      border: 1px solid var(--stroke);
+      border-radius: var(--radius-2xl);
+      padding: 24px;
+    }
+
+    .field {
+      display: grid;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    label {
+      font-weight: 500;
+      color: var(--ink-1);
+    }
+
+    .input,
+    .textarea,
+    .select {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--stroke);
+      border-radius: var(--radius-md);
+      color: var(--ink-1);
+      padding: 12px 14px;
+      font: inherit;
+      width: 100%;
+      transition: all var(--transition);
+    }
+
+    .input:focus,
+    .textarea:focus,
+    .select:focus {
+      outline: none;
+      border-color: var(--neon-cyan);
+      box-shadow: 0 0 0 2px rgba(0, 247, 255, 0.1);
+    }
+
+    .textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--deep-blue-light);
+      border-top: 1px solid var(--stroke);
+      margin-top: 80px;
+    }
+
+    .footer-top {
+      padding: 60px 0;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 40px;
+    }
+
+    .foot-brand {
+      display: grid;
+      gap: 16px;
+    }
+
+    .foot-logo {
+      width: 46px;
+      height: 46px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--neon-cyan), var(--electric-purple));
+      box-shadow: var(--glow-cyan);
+    }
+
+    .foot-muted {
+      color: var(--ink-3);
+    }
+
+    .foot-col h6 {
+      margin: 0 0 16px;
+      font-size: 1rem;
+      color: var(--ink-1);
+    }
+
+    .foot-col a {
+      display: block;
+      color: var(--ink-2);
+      padding: 8px 0;
+      transition: color var(--transition);
+    }
+
+    .foot-col a:hover {
+      color: var(--neon-cyan);
+    }
+
+    .newsletter {
+      display: grid;
+      gap: 16px;
+    }
+
+    .newsletter .row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--stroke);
+      padding: 24px 0;
+      color: var(--ink-3);
+      font-size: 0.9rem;
+    }
+
+    .legal {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .legal a {
+      color: var(--ink-2);
+      transition: color var(--transition);
+    }
+
+    .legal a:hover {
+      color: var(--neon-cyan);
+    }
+
+    /* Custom Cursor (desktop only) */
+    .cursor {
+      position: fixed;
+      width: 16px;
+      height: 16px;
+      border-radius: 999px;
+      background: var(--neon-cyan);
+      mix-blend-mode: difference;
+      pointer-events: none;
+      z-index: 1100;
+      transform: translate(-50%, -50%);
+      transition: transform 0.08s ease;
+    }
+
+    .cursor-follower {
+      position: fixed;
+      width: 36px;
+      height: 36px;
+      border: 2px solid var(--neon-cyan);
+      border-radius: 999px;
+      pointer-events: none;
+      z-index: 1099;
+      transform: translate(-50%, -50%);
+      transition: transform 0.25s ease, width 0.25s ease, height 0.25s ease, opacity 0.2s ease;
+      opacity: 0.7;
+    }
+
+    @media (hover: none) and (pointer: coarse) {
+      .cursor, .cursor-follower {
+        display: none;
+      }
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .fade-in {
+      animation: fadeIn 0.8s ease forwards;
+    }
+
+    .delay-1 { animation-delay: 0.1s; }
+    .delay-2 { animation-delay: 0.2s; }
+    .delay-3 { animation-delay: 0.3s; }
+    .delay-4 { animation-delay: 0.4s; }
+
+    /* Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 1024px) {
+      .section {
+        padding: 80px 0;
+      }
+      
+      .compare {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav {
+        display: none;
+      }
+
+      .hamburger {
+        display: grid;
+      }
+
+      .hero {
+        padding: 100px 20px 60px;
+      }
+
+      .hero h1 {
+        font-size: 2.5rem;
+      }
+
+      .cta-row {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .section {
+        padding: 60px 0;
+      }
+
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .legal {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="header">
+    <div class="bar wrap">
+      <a class="brand" href="#" aria-label="NexusAI home">
+        <span class="brand-logo" aria-hidden="true">TS</span>
+        <span class="brand-name">Tech Solutions</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="#services">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="#process">Process</a>
+        <a href="#cases">Case Studies</a>
+        <a href="faq.html">FAQ</a>
+        <a href="#contact" class="btn btn-secondary">Contact</a>
+      </nav>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+  <span></span>
+ 
+
+</button>
+    </div>
+    <div class="mobile-panel" id="mobilePanel" aria-hidden="true">
+      <div class="mobile-sheet" id="mobileSheet">
+        <div class="mobile-head">
+          <div class="brand"><span class="brand-logo">TS</span><span class="brand-name">Tech Solutions</span></div>
+
+        </div>
+        <nav class="mobile-nav" aria-label="Mobile">
+          <a href="index.html">Home</a>
+          <a href="#services">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="#process">Process</a>
+          <a href="#cases">Case Studies</a>
+      
+          <a href="faq.html">FAQ</a>
+          <a href="#contact" class="btn btn-primary" style="text-align:center">Book a Call</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Hero -->
+<!-- Hero -->
+<section class="hero" id="home">
+  <canvas id="neural-network" aria-hidden="true" style="position:absolute; top:0; left:0; width:100%; height:100%; z-index:1;"></canvas>
+  <div class="hero-inner wrap" id="main" style="position:relative; z-index:2;">
+    <span class="eyebrow fade-in"><span class="dot"></span> Enterprise-grade AI, delivered</span>
+    <h1 class="fade-in delay-1">Empowering Businesses with the Intelligence of AI</h1>
+    <p class="fade-in delay-2">From automation to creativity—your AI transformation starts here. We design, build, and deploy secure AI systems that drive measurable outcomes.</p>
+    <div class="cta-row fade-in delay-3">
+      <a href="#contact" class="btn btn-primary">Start Your AI Journey</a>
+      <a href="projects.html" class="btn btn-primary">See Our Projects</a>
+    </div>
+  </div>
+  <div class="scroll-indicator fade-in delay-4" aria-hidden="true">
+
+    <div class="line"></div>
+  </div>
+  
+</section>
+
+  <!-- Services -->
+<section class="section" id="services">
+  <div class="wrap">
+    <h2 class="section-title">Our Digital Services</h2>
+    <p class="section-lead">Comprehensive digital solutions to grow your business—from websites to AI automation.</p>
+    <div class="services-grid">
+      <article class="card service-card">
+        <div class="icon">💻</div>
+        <h3>Smart Website Development</h3>
+    <p>We provide you with a template related to your business and customize it according to your requirements, delivering a professional website with modern design and fast performance.</p>
+
+        <span class="chip">Responsive Design</span>
+        <a href="services.html" class="btn-inline">Learn more →</a>
+      </article>
+
+        <article class="card service-card">
+        <div class="icon">💻</div>
+        <h3>Dedicated Website Development</h3>
+        <p>We build professional, modern websites with fast performance — exactly how you want them.</p>
+        <span class="chip">Responsive Design</span>
+        <a href="services.html" class="btn-inline">Learn more →</a>
+      </article>
+      <article class="card service-card">
+        <div class="icon">🤖</div>
+        <h3>AI Chatbot Integration</h3>
+        <p>chatbots integrate 1000 replies/month (I integrate chatbots with 1000 replies/month) to answer customer queries automatically.</p>
+        <span class="chip">24/7 Support</span>
+        <a href="services.html" class="btn-inline">Learn more →</a>
+      </article>
+      <article class="card service-card">
+        <div class="icon">📊</div>
+        <h3>HubSpot CRM Setup</h3>
+        <p>HubSpot free plan integrate (I integrate HubSpot free plan) to manage your basic customer relationships.</p>
+        <span class="chip">Free CRM</span>
+        <a href="services.html" class="btn-inline">Learn more →</a>
+      </article>
+      <article class="card service-card">
+        <div class="icon">💬</div>
+        <h3>Live Chat Management</h3>
+        <p>HubSpot live chat manage (I manage live chat via HubSpot) to handle customer inquiries in real-time.</p>
+        <span class="chip">Instant Support</span>
+        <a href="services.html" class="btn-inline">Learn more →</a>
+      </article>
+      <article class="card service-card">
+        <div class="icon">📇</div>
+        <h3>Business Cards</h3>
+        <p>Professional business cards (I design professional business cards) that represent your brand.</p>
+        <span class="chip">Print-Ready</span>
+        <a href="services.html" class="btn-inline">Learn more →</a>
+      </article>
+      <article class="card service-card">
+        <div class="icon">✨</div>
+        <h3>Logo Design</h3>
+        <p>Unique logos (I create unique logos) that capture your company's identity and values.</p>
+        <span class="chip">Brand Identity</span>
+        <a href="services.html" class="btn-inline">Learn more →</a>
+      </article>
+      <article class="card service-card">
+  <div class="icon">🎬</div>
+  <h3>Video Editing</h3>
+  <p>Professional editing for ads, reels, YouTube videos & promos—cuts, color grading, sound, captions & smooth transitions.</p>
+  <span class="chip">Cinematic Cuts</span>
+  <span class="chip">Color Grading</span>
+  <a href="services.html#video-editing" class="btn-inline">Learn more →</a>
+</article>
+
+      <article class="card service-card">
+        <div class="icon">🎥</div>
+        <h3>Promotional Videos</h3>
+        <p>Short promotional videos (I create short promotional videos) to showcase your products/services.</p>
+        <span class="chip">Engaging Content</span>
+        <a href="services.html" class="btn-inline">Learn more →</a>
+      </article>
+    </div>
+  </div>
+</section>
+  <!-- Transformation -->
+  <section class="section" id="transformation">
+    <div class="wrap">
+      <h2 class="section-title">We turn your time into results</h2>
+      <p class="section-lead">Move from manual, costly processes to automated, data-driven operations with measurable ROI.</p>
+      <div class="compare">
+        <div class="pane bad">
+          <div class="compare-graphic" style="background-image:url('data:image/svg+xml;utf8,\
+            <svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 24 24\' fill=\'%23ff4d4d\'><path d=\'M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14z\'/><path d=\'M11 17h2v-4h4v-2h-4V7h-2v4H7v2h4z\'/></svg>');"></div>
+          <h4>Before AI</h4>
+          <p>Manual, inconsistent processes. Long response times. Guesswork. Missed opportunities.</p>
+        </div>
+        <div class="pane good">
+          <div class="compare-graphic" style="background-image:url('data:image/svg+xml;utf8,\
+            <svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 24 24\' fill=\'%2300f7ff\'><path d=\'M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14z\'/><path d=\'M18 13H6v-2h12v2z\'/></svg>');"></div>
+          <h4>With Our AI</h4>
+          <p>Automated workflows. Data-driven decisions. Predictive insights. Scalable growth.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section" id="process">
+    <div class="wrap">
+      <h2 class="section-title">Our Delivery Process</h2>
+      <p class="section-lead">Transparent, collaborative, and outcomes-focused—so you always know what's next.</p>
+      <div class="timeline">
+        <div class="card step">
+          <div class="num">01</div>
+          <h5>Discovery</h5>
+          <p>Stakeholder interviews, data audit, and success metrics.</p>
+        </div>
+        <div class="card step">
+          <div class="num">02</div>
+          <h5>Design</h5>
+          <p>Solution architecture, UX, and technical plan with milestones.</p>
+        </div>
+        <div class="card step">
+          <div class="num">03</div>
+          <h5>Build</h5>
+          <p>Model development, integrations, and rigorous QA.</p>
+        </div>
+        <div class="card step">
+          <div class="num">04</div>
+          <h5>Launch</h5>
+          <p>Secure deployment, training, and monitoring with SLAs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Studies -->
+  <section class="section" id="cases">
+    <div class="wrap">
+      <h2 class="section-title">Proven Results</h2>
+      <p class="section-lead">Real outcomes we've delivered across industries.</p>
+      <div class="cases" aria-roledescription="carousel">
+        <div class="cases-track" id="casesTrack">
+          <article class="case">
+            <div class="chip">Support</div>
+            <h6>80% faster responses</h6>
+            <p>AI chatbot reduced median response time while boosting CSAT to 4.7/5.</p>
+          </article>
+          <article class="case">
+            <div class="chip">Content</div>
+            <h6>5x content velocity</h6>
+            <p>On-brand content factory with approvals & guardrails for a global retailer.</p>
+          </article>
+          <article class="case">
+            <div class="chip">Analytics</div>
+            <h6>Quarterly ROI unlocked</h6>
+            <p>Predictive models identified upsell segments worth $2.4M ARR.</p>
+          </article>
+          <article class="case">
+            <div class="chip">Ops</div>
+            <h6>35% cost reduction</h6>
+            <p>Document processing automation for invoices and claims.</p>
+          </article>
+          <article class="case">
+            <div class="chip">Marketing</div>
+            <h6>ROAS +42%</h6>
+            <p>Creative testing & targeting optimization across paid channels.</p>
+          </article>
+          <article class="case">
+            <div class="chip">Security</div>
+            <h6>Risk guardrails</h6>
+            <p>Safety filters and auditing in highly regulated environment.</p>
+          </article>
+        </div>
+      </div>
+      <div class="cases-controls">
+        <button class="btn-ghost" id="prevCase" aria-label="Previous">◀</button>
+        <button class="btn-ghost" id="nextCase" aria-label="Next">▶</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <h2 class="section-title">Book a free consultation</h2>
+      <p class="section-lead">Tell us about your goals. We'll propose a pragmatic plan with timelines and costs.</p>
+      <div class="contact-grid">
+        <aside class="contact-info">
+          <h3>AI Solutions</h3>
+          <p class="foot-muted">Suite 1200, 595 Burrard St, Vancouver, BC · +1 (604) 555-0199</p>
+          <p>We serve clients across North America and globally. Remote-first, security-focused, outcomes-obsessed.</p>
+          <div class="chip">📧 ai.sadaatomomineen@gmail.com</div>
+          <div class="chip">🕘 Mon–Fri, 9:00–18:00 PST</div>
+        </aside>
+     <script src="https://js-na2.hsforms.net/forms/embed/243596963.js" defer></script>
+<div class="hs-form-frame" data-region="na2" data-form-id="600e73ed-d335-4fc3-9b91-bbadb2bd8a11" data-portal-id="243596963"></div>
+    </div>
+  </section>
+    <!-- Trust Logos -->
+<section class="follow-us">
+  <div class="follow-us-inner">
+    <h3>Follow Us On</h3>
+    <div class="social-carousel">
+      <div class="social-track">
+        <!-- Social Media Icons - First Set -->
+        <a href="https://instagram.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#E1306C">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+          </svg>
+        </a>
+        <a href="https://facebook.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#1877F2">
+            <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+          </svg>
+        </a>
+        <a href="https://linkedin.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#0A66C2">
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+        </a>
+        <a href="https://fiverr.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#1DBF73">
+            <path d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.998-3.818-3.998-.47 0-.92.084-1.336.25C14.818 2.415 13.51 1.5 12 1.5s-2.816.917-3.437 2.25c-.415-.165-.866-.25-1.336-.25-2.11 0-3.818 1.79-3.818 4 0 .494.083.964.237 1.4-1.272.65-2.147 2.018-2.147 3.6 0 1.495.782 2.798 1.942 3.486-.02.17-.032.34-.032.514 0 2.21 1.708 4 3.818 4 .47 0 .92-.086 1.335-.25.62 1.334 1.926 2.25 3.437 2.25 1.512 0 2.818-.916 3.437-2.25.415.163.865.248 1.336.248 2.11 0 3.818-1.79 3.818-4 0-.174-.012-.344-.033-.513 1.158-.687 1.943-1.99 1.943-3.484zm-6.616-3.334l-4.334 6.5c-.145.217-.382.334-.625.334-.143 0-.288-.04-.416-.126l-.115-.094-2.415-2.415c-.293-.293-.293-.768 0-1.06s.768-.294 1.06 0l1.77 1.767 3.825-5.74c.23-.345.696-.436 1.04-.207.346.23.44.696.21 1.04z"/>
+          </svg>
+        </a>
+        <a href="https://upwork.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#6FDA44">
+            <path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.406-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/>
+          </svg>
+        </a>
+        <a href="https://wa.me/923189669802?text=Hello!%20How%20can%20I%20help%20you%20%3A%29" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#25D366">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+        </a>
+        <a href="https://tiktok.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#000000">
+            <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+          </svg>
+        </a>
+        
+        <!-- Duplicate Set for Seamless Looping -->
+        <a href="https://instagram.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#E1306C">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+          </svg>
+        </a>
+        <a href="https://facebook.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#1877F2">
+            <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+          </svg>
+        </a>
+        <a href="https://linkedin.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#0A66C2">
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+        </a>
+        <a href="https://fiverr.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#1DBF73">
+            <path d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.998-3.818-3.998-.47 0-.92.084-1.336.25C14.818 2.415 13.51 1.5 12 1.5s-2.816.917-3.437 2.25c-.415-.165-.866-.25-1.336-.25-2.11 0-3.818 1.79-3.818 4 0 .494.083.964.237 1.4-1.272.65-2.147 2.018-2.147 3.6 0 1.495.782 2.798 1.942 3.486-.02.17-.032.34-.032.514 0 2.21 1.708 4 3.818 4 .47 0 .92-.086 1.335-.25.62 1.334 1.926 2.25 3.437 2.25 1.512 0 2.818-.916 3.437-2.25.415.163.865.248 1.336.248 2.11 0 3.818-1.79 3.818-4 0-.174-.012-.344-.033-.513 1.158-.687 1.943-1.99 1.943-3.484zm-6.616-3.334l-4.334 6.5c-.145.217-.382.334-.625.334-.143 0-.288-.04-.416-.126l-.115-.094-2.415-2.415c-.293-.293-.293-.768 0-1.06s.768-.294 1.06 0l1.77 1.767 3.825-5.74c.23-.345.696-.436 1.04-.207.346.23.44.696.21 1.04z"/>
+          </svg>
+        </a>
+        <a href="https://upwork.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#6FDA44">
+            <path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.406-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/>
+          </svg>
+        </a>
+        <a href="https://wa.me/923189669802?text=Hello!%20How%20can%20I%20help%20you%20%3A%29" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#25D366">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+        </a>
+        <a href="https://tiktok.com" class="social-icon" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="#000000">
+            <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .follow-us {
+    padding: 4rem 0;
+    background: #f8f9fa;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .follow-us-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+  }
+  
+  .follow-us h3 {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 2.5rem;
+    font-weight: 600;
+  }
+  
+  .social-carousel {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+  }
+  
+  .social-track {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+    width: max-content;
+    animation: scroll 20s linear infinite;
+    will-change: transform;
+  }
+  
+  .social-icon {
+    flex: 0 0 auto;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    border-radius: 50%;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+  
+  .social-icon svg {
+    width: 60%;
+    height: 60%;
+  }
+  
+  .social-icon:hover {
+    transform: scale(1.15) translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+  }
+  
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .social-icon {
+      width: 60px;
+      height: 60px;
+    }
+    
+    .social-track {
+      gap: 2rem;
+    }
+    
+    .follow-us h3 {
+      font-size: 1.5rem;
+    }
+  }
+</style>
+
+<script>
+  // Pause animation on hover
+  const carousel = document.querySelector('.social-carousel');
+  const track = document.querySelector('.social-track');
+  
+  carousel.addEventListener('mouseenter', () => {
+    track.style.animationPlayState = 'paused';
+  });
+  
+  carousel.addEventListener('mouseleave', () => {
+    track.style.animationPlayState = 'running';
+  });
+</script>
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-grid wrap">
+        <div class="foot-brand">
+         <span class="brand-logo" aria-hidden="true">TS</span>
+          <strong>Tech Solutions</strong>
+          <p class="foot-muted">Enterprise AI solutions for automation, analytics, and growth. Built with privacy, security, and performance.</p>
+        </div>
+        <div class="foot-col">
+          <h6>Company</h6>
+          <a href="#services">Services</a>
+          <a href="#process">Process</a>
+          <a href="#cases">Case Studies</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="foot-col">
+          <h6>Resources</h6>
+          <a href="#faq">FAQ</a>
+          <a href="#">Security</a>
+          <a href="#">Privacy</a>
+          <a href="#">Status</a>
+        </div>
+     <div class="footer-col">
+                    <h3>Contact</h3>
+              <p><i class="fas fa-map-marker-alt"></i>📍 1103 MARATHON AVE PICKERING, ON, L1X  0L7</p>
+                      <p><i class="fas fa-phone-alt"></i> <a href="tel:+14165551234">📞+1 437-993-7092</a></p>
+                      <p><i class="fas fa-envelope"></i> <a href="mailto:info@mapleleaftax.ca">✉️ trustedsolutionscanada@gmail.com</a></p>
+
+                </div>
+       
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="legal wrap">
+        <div>© <span id="year"></span> Tech Solutions. All rights reserved.</div>
+        <div>Made in Canada •<a href="#">Terms</a> • <a href="#">Privacy</a></div>
+      </div>
+    </div>
+  </footer>
+  
+<a href="https://wa.me/923189669802?text=Hello!%20How%20can%20I%20help%20you%20%3A%29"  class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="currentColor">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+
+<style>
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  width: 56px;
+  height: 56px;
+  background: #25D366;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  z-index: 100;
+  transition: all 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+  background: #128C7E;
+}
+
+@media (max-width: 768px) {
+  .whatsapp-float {
+    width: 48px;
+    height: 48px;
+    bottom: 16px;
+    left: 16px;
+  }
+}
+</style>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  
+  <script>
+
+// =============================
+// Header behavior (sticky, mobile)
+// =============================
+const header = document.getElementById('header');
+const hamburger = document.getElementById('hamburger');
+const mobilePanel = document.getElementById('mobilePanel');
+const mobileSheet = document.getElementById('mobileSheet');
+
+const setHeaderSolid = () => {
+  if (window.scrollY > 10) header.classList.add('header-solid');
+  else header.classList.remove('header-solid');
+}
+setHeaderSolid();
+window.addEventListener('scroll', setHeaderSolid, { passive: true });
+
+const toggleMobile = () => {
+  const isOpen = hamburger.getAttribute('aria-expanded') === 'true';
+  
+  if (isOpen) {
+    // Close the menu
+    mobileSheet.style.transform = 'translateX(100%)';
+    setTimeout(() => { 
+      mobilePanel.style.display = 'none'; 
+      mobilePanel.setAttribute('aria-hidden', 'true');
+    }, 300);
+  } else {
+    // Open the menu
+    mobilePanel.style.display = 'block';
+    requestAnimationFrame(() => { mobileSheet.style.transform = 'translateX(0)'; });
+    mobilePanel.setAttribute('aria-hidden', 'false');
+  }
+  
+  hamburger.setAttribute('aria-expanded', !isOpen);
+  hamburger.classList.toggle('is-active');
+}
+
+hamburger.addEventListener('click', toggleMobile);
+mobilePanel.addEventListener('click', (e) => { 
+  if (e.target === mobilePanel) {
+    toggleMobile();
+  }
+});
+
+    // =============================
+    // Custom cursor (desktop only)
+    // =============================
+    const cursor = document.getElementById('cursor');
+    const follower = document.getElementById('cursorFollower');
+    document.addEventListener('mousemove', (e) => {
+      cursor.style.left = e.clientX + 'px';
+      cursor.style.top = e.clientY + 'px';
+      follower.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
+    });
+    document.querySelectorAll('a, button, .card').forEach(el => {
+      el.addEventListener('mouseenter', () => { 
+        follower.style.width = '56px'; 
+        follower.style.height = '56px'; 
+        follower.style.opacity = '0.5'; 
+      });
+      el.addEventListener('mouseleave', () => { 
+        follower.style.width = '36px'; 
+        follower.style.height = '36px'; 
+        follower.style.opacity = '0.7'; 
+      });
+    });
+
+    // =============================
+    // Canvas: Neural Network (Hero)
+    // Enhanced performance with DPR & connection culling
+    // =============================
+    const nnCanvas = document.getElementById('neural-network');
+    const nnCtx = nnCanvas.getContext('2d');
+    function resizeCanvas(c) {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      c.width = Math.floor(c.clientWidth * dpr);
+      c.height = Math.floor(c.clientHeight * dpr);
+      return dpr;
+    }
+    const nnDpr = () => resizeCanvas(nnCanvas);
+    let dpr = nnDpr();
+
+    class Node { 
+      constructor(x, y){ 
+        this.x = x; 
+        this.y = y; 
+        this.pulse = Math.random() * Math.PI * 2; 
+        this.r = 2.2; 
+      } 
+      update(){ this.pulse += 0.01; } 
+      draw(ctx){ 
+        ctx.beginPath(); 
+        ctx.arc(this.x, this.y, this.r + Math.sin(this.pulse)*0.9, 0, Math.PI*2); 
+        ctx.fillStyle = `rgba(0,247,255,${0.55 + Math.sin(this.pulse)*0.35})`; 
+        ctx.fill(); 
+      } 
+    }
+    
+    class Edge { 
+      constructor(a,b){ 
+        this.a=a; 
+        this.b=b; 
+        this.p = Math.random()*Math.PI*2; 
+      } 
+      update(){ this.p += 0.004; } 
+      draw(ctx){ 
+        const alpha = 0.22 + Math.sin(this.p)*0.18; 
+        ctx.beginPath(); 
+        ctx.moveTo(this.a.x, this.a.y); 
+        ctx.lineTo(this.b.x, this.b.y); 
+        ctx.strokeStyle = `rgba(0,247,255,${alpha})`; 
+        ctx.lineWidth = 0.6; 
+        ctx.stroke(); 
+      } 
+    }
+
+    let nodes = [], edges = [];
+    function initNN(){
+      nodes = []; edges = [];
+      const w = nnCanvas.width, h = nnCanvas.height;
+      const count = Math.round((w*h)/(220*220)); // density-based
+      for(let i=0;i<count;i++){
+        nodes.push(new Node(Math.random()*w, Math.random()*h));
+      }
+      for(let i=0;i<nodes.length;i++){
+        for(let j=i+1;j<nodes.length;j++){
+          const dx = nodes[i].x - nodes[j].x; 
+          const dy = nodes[i].y - nodes[j].y; 
+          const dist = Math.hypot(dx,dy);
+          if(dist < 260*dpr) edges.push(new Edge(nodes[i], nodes[j]));
+        }
+      }
+    }
+    initNN();
+
+    let nnActive = true;
+    function drawNN(){
+      if(!nnActive) { requestAnimationFrame(drawNN); return; }
+      nnCtx.clearRect(0,0,nnCanvas.width, nnCanvas.height);
+      edges.forEach(e=>{ e.update(); e.draw(nnCtx); });
+      nodes.forEach(n=>{ n.update(); n.draw(nnCtx); });
+      requestAnimationFrame(drawNN);
+    }
+    drawNN();
+
+    // Pause when hero is out of view
+    const heroObserver = new IntersectionObserver((entries)=>{
+      nnActive = entries[0].isIntersecting;
+    }, {threshold: 0});
+    heroObserver.observe(document.querySelector('.hero'));
+
+    // Resize handling (throttled)
+    let resizeTimer; 
+    window.addEventListener('resize', ()=>{
+      clearTimeout(resizeTimer); 
+      resizeTimer = setTimeout(()=>{ 
+        dpr = nnDpr(); 
+        initNN(); 
+      }, 120);
+    });
+
+    // =============================
+    // FAQ Accordion
+    // =============================
+    document.querySelectorAll('.qa button').forEach(button => {
+      button.addEventListener('click', () => {
+        const qa = button.parentElement;
+        const isExpanded = button.getAttribute('aria-expanded') === 'true';
+        button.setAttribute('aria-expanded', !isExpanded);
+        qa.classList.toggle('active');
+      });
+    });
+
+    // =============================
+    // Case Studies Slider
+    // =============================
+    const casesTrack = document.getElementById('casesTrack');
+    const prevBtn = document.getElementById('prevCase');
+    const nextBtn = document.getElementById('nextCase');
+    let currentSlide = 0;
+    const slideCount = document.querySelectorAll('.case').length;
+    const slideWidth = document.querySelector('.case').offsetWidth;
+
+    function updateSlider() {
+      casesTrack.style.transform = `translateX(-${currentSlide * slideWidth}px)`;
+    }
+
+    nextBtn.addEventListener('click', () => {
+      if (currentSlide < slideCount - 1) {
+        currentSlide++;
+        updateSlider();
+      }
+    });
+
+    prevBtn.addEventListener('click', () => {
+      if (currentSlide > 0) {
+        currentSlide--;
+        updateSlider();
+      }
+    });
+
+    // =============================
+    // Form Handling
+    // =============================
+    const contactForm = document.getElementById('contactForm');
+    const formStatus = document.getElementById('formStatus');
+
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      
+      const formData = new FormData(contactForm);
+      formStatus.textContent = 'Sending...';
+      
+      try {
+        // Simulate form submission
+        await new Promise(resolve => setTimeout(resolve, 1500));
+        formStatus.textContent = 'Thank you! We\'ll be in touch soon.';
+        contactForm.reset();
+      } catch (error) {
+        formStatus.textContent = 'Error sending message. Please try again.';
+      }
+    });
+
+    // =============================
+    // Set current year in footer
+    // =============================
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // =============================
+    // Smooth scrolling for anchor links
+    // =============================
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          window.scrollTo({
+            top: target.offsetTop - 80,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // =============================
+    // Initialize GSAP animations
+    // =============================
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Animate sections on scroll
+    document.querySelectorAll('.section').forEach(section => {
+      gsap.from(section, {
+        scrollTrigger: {
+          trigger: section,
+          start: 'top 80%',
+          toggleActions: 'play none none none'
+        },
+        opacity: 0,
+        y: 50,
+        duration: 0.8,
+        ease: 'power2.out'
+      });
+    });
+
+    // Animate cards individually
+    document.querySelectorAll('.card').forEach((card, i) => {
+      gsap.from(card, {
+        scrollTrigger: {
+          trigger: card,
+          start: 'top 80%',
+          toggleActions: 'play none none none'
+        },
+        opacity: 0,
+        y: 30,
+        duration: 0.6,
+        delay: i * 0.1,
+        ease: 'power2.out'
+      });
+    });
+  </script>
+
+</body>
+</html>

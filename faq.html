@@ -1,0 +1,1237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <!-- Start of HubSpot Embed Code -->
+<script type="text/javascript" id="hs-script-loader" async defer src="//js-na1.hs-scripts.com/243596963.js"></script>
+<!-- End of HubSpot Embed Code -->
+ 
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>TS FAQs</title>
+  <meta name="description" content="Frequently asked questions about NexusAI's enterprise AI solutions, services, and implementation process." />
+  <meta name="theme-color" content="#0a0e23" />
+  
+  <!-- Preload critical resources -->
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" as="style" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  
+  <!-- Favicon with dark/light mode support -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='1'%3E%3Cstop stop-color='%2300f7ff'/%3E%3Cstop stop-color='%239d00ff' offset='1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%230a0e23'/%3E%3Cpath d='M18 42c-2-12 6-22 17-22 9 0 11 7 11 10 0 9-6 14-13 14-4 0-8-2-10-5l-4 3c3 5 9 8 14 8 11 0 19-8 19-20 0-8-6-16-16-16-14 0-24 13-18 28l4-0.9z' fill='url(%23g)'/%3E%3C/svg%3E" />
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  
+  <!-- Critical CSS (inlined for performance) -->
+  <style>
+    /* =========================================
+       Root Theme & Base Styles
+    ========================================== */
+    :root {
+      --deep-blue: #0a0e23;
+      --deep-blue-light: #12173a;
+      --neon-cyan: #00f7ff;
+      --electric-purple: #9d00ff;
+      --glass: rgba(255, 255, 255, 0.06);
+      --glass-heavy: rgba(10, 14, 35, 0.85);
+      --ink-1: rgba(255, 255, 255, 0.96);
+      --ink-2: rgba(255, 255, 255, 0.78);
+      --ink-3: rgba(255, 255, 255, 0.56);
+      --stroke: rgba(255, 255, 255, 0.12);
+      --stroke-heavy: rgba(255, 255, 255, 0.2);
+      --glow-cyan: 0 0 24px rgba(0, 247, 255, 0.45);
+      --glow-purple: 0 0 24px rgba(157, 0, 255, 0.45);
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 22px;
+      --radius-2xl: 28px;
+      --shadow-soft: 0 16px 48px rgba(0, 0, 0, 0.25);
+      --shadow-hard: 0 8px 24px rgba(0, 0, 0, 0.35);
+      --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* Dark mode preference */
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --deep-blue: #0a0e23;
+        --ink-1: rgba(255, 255, 255, 0.96);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(1200px 600px at 10% -10%, rgba(157,0,255,0.15), transparent 60%),
+                  radial-gradient(900px 500px at 110% 10%, rgba(0,247,255,0.12), transparent 55%),
+                  var(--deep-blue);
+      color: var(--ink-1);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Typography */
+    h1, h2, h3, h4, h5, h6 {
+      font-weight: 700;
+      line-height: 1.2;
+      margin: 0 0 0.5em;
+    }
+
+    p {
+      margin: 0 0 1em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: color var(--transition);
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+      height: auto;
+    }
+
+    ::selection {
+      background: rgba(0,247,255,0.25);
+      color: white;
+    }
+
+    /* Accessibility */
+    .visually-hidden {
+      position: absolute !important;
+      height: 1px;
+      width: 1px;
+      overflow: hidden;
+      clip: rect(1px, 1px, 1px, 1px);
+      white-space: nowrap;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      z-index: 10000;
+      background: #111432;
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: var(--radius-md);
+      transition: transform 0.2s ease;
+    }
+
+    .skip-link:focus {
+      left: 16px;
+      top: 16px;
+      outline: 2px solid var(--neon-cyan);
+      transform: translateY(0);
+    }
+
+    /* Layout Utilities */
+    .wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      width: 100%;
+    }
+
+    .section {
+      padding: 100px 0;
+      position: relative;
+    }
+
+    .grid {
+      display: grid;
+      gap: 24px;
+    }
+
+    .flex {
+      display: flex;
+      gap: 16px;
+    }
+
+    /* Buttons & Interactive Elements */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-weight: 600;
+      text-align: center;
+      cursor: pointer;
+      transition: all var(--transition);
+      border: 1px solid transparent;
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .btn-primary {
+      background: linear-gradient(45deg, var(--neon-cyan), var(--electric-purple));
+      color: var(--deep-blue);
+      box-shadow: var(--glow-purple);
+    }
+
+    .btn-primary:hover {
+      box-shadow: 0 0 0 4px rgba(157,0,255,0.12), 0 0 0 8px rgba(0,247,255,0.12);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: rgba(255,255,255,0.04);
+      color: var(--ink-1);
+      border-color: var(--stroke);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--neon-cyan);
+      box-shadow: var(--glow-cyan);
+      transform: translateY(-2px);
+    }
+
+    /* Cards */
+    .card {
+      background: var(--glass);
+      border: 1px solid var(--stroke);
+      border-radius: var(--radius-2xl);
+      padding: 28px;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hard);
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: -2px;
+      z-index: -1;
+      border-radius: calc(var(--radius-2xl) + 2px);
+      background: linear-gradient(45deg, rgba(0,247,255,0.25), rgba(157,0,255,0.25));
+      filter: blur(20px);
+      opacity: 0;
+      transition: opacity var(--transition);
+    }
+
+    .card:hover::before {
+      opacity: 1;
+    }
+
+    /* Header Styles */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      transition: background 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .site-header .bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      width: 34px;
+      height: 34px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--neon-cyan), var(--electric-purple));
+      box-shadow: var(--glow-cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: var(--deep-blue);
+    }
+
+    .brand-name {
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      font-size: 1.1rem;
+      background: linear-gradient(90deg, var(--neon-cyan), white);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* Navigation */
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav a {
+      color: var(--ink-2);
+      font-weight: 500;
+      position: relative;
+      padding: 8px 0;
+    }
+
+    .nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--neon-cyan), var(--electric-purple));
+      transition: width var(--transition);
+    }
+
+    .nav a:hover {
+      color: var(--ink-1);
+    }
+
+    .nav a:hover::after {
+      width: 100%;
+    }
+
+    /* Mobile Navigation */
+ /* Mobile Navigation */
+.hamburger {
+  display: none;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--neon-cyan);
+  background: var(--glass);
+  place-items: center;
+  cursor: pointer;
+  z-index: 1001;
+  position: relative;
+  color: var(--ink-1); /* Taaki currentColor bhi same ho */
+}
+
+.hamburger span {
+  width: 20px;
+  height: 2px;
+  background: var(--ink-1);
+  position: relative;
+  display: block;
+  transition: transform var(--transition);
+}
+
+.hamburger span::before,
+.hamburger span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--ink-1); /* currentColor hata diya aur same variable use kiya */
+  transition: transform var(--transition);
+}
+
+.hamburger span::before {
+  top: -6px;
+}
+
+.hamburger span::after {
+  top: 6px;
+}
+
+
+    .mobile-panel {
+      position: fixed;
+      inset: 0;
+      background: rgba(10,14,35,0.7);
+      backdrop-filter: blur(8px);
+      display: none;
+      z-index: 999;
+    }
+
+    .mobile-sheet {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: min(86%, 380px);
+      height: 100%;
+      background: var(--deep-blue-light);
+      box-shadow: -20px 0 60px rgba(0,0,0,0.45);
+      border-left: 1px solid var(--stroke);
+      transform: translateX(100%);
+      transition: transform 0.35s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .mobile-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--stroke);
+    }
+
+    .mobile-nav {
+      display: grid;
+      padding: 12px 20px;
+      gap: 8px;
+    }
+
+    .mobile-nav a {
+      padding: 14px 12px;
+      border-radius: var(--radius-md);
+      color: var(--ink-1);
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--stroke);
+      transition: all var(--transition);
+    }
+
+    .mobile-nav a:hover {
+      border-color: var(--neon-cyan);
+      background: rgba(0, 247, 255, 0.05);
+    }
+
+    /* FAQ Page Specific Styles */
+    .faq-hero {
+      position: relative;
+      min-height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 140px 24px 80px;
+      overflow: hidden;
+    }
+
+    .faq-hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      line-height: 1.08;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      background: linear-gradient(90deg, var(--neon-cyan), var(--electric-purple));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 0 0 transparent;
+      margin-bottom: 24px;
+    }
+
+    .faq-hero p {
+      font-size: clamp(1.05rem, 2vw, 1.25rem);
+      color: var(--ink-2);
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .search-container {
+      max-width: 680px;
+      margin: 40px auto 0;
+      position: relative;
+    }
+
+    .search-input {
+      background: var(--glass);
+      border: 1px solid var(--stroke);
+      border-radius: 999px;
+      color: var(--ink-1);
+      padding: 16px 24px;
+      font: inherit;
+      width: 100%;
+      transition: all var(--transition);
+      padding-left: 52px;
+      font-size: 1.05rem;
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--neon-cyan);
+      box-shadow: 0 0 0 4px rgba(0, 247, 255, 0.1);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--ink-3);
+    }
+
+    .faq-categories {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 32px 0 48px;
+    }
+
+    .category-btn {
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--stroke);
+      color: var(--ink-2);
+      font-weight: 500;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .category-btn:hover,
+    .category-btn.active {
+      background: rgba(0, 247, 255, 0.1);
+      border-color: var(--neon-cyan);
+      color: var(--ink-1);
+    }
+
+    .faq-container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .faq-section {
+      margin-bottom: 60px;
+    }
+
+    .faq-section h2 {
+      font-size: 1.5rem;
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--stroke);
+      color: var(--neon-cyan);
+    }
+
+    .qa {
+      border: 1px solid var(--stroke);
+      background: var(--glass);
+      border-radius: var(--radius-md);
+      margin-bottom: 12px;
+      overflow: hidden;
+      transition: all var(--transition);
+    }
+
+    .qa:hover {
+      border-color: var(--stroke-heavy);
+    }
+
+    .qa button {
+      width: 100%;
+      text-align: left;
+      padding: 20px;
+      background: transparent;
+      border: 0;
+      color: var(--ink-1);
+      font-weight: 600;
+      display: grid;
+      grid-template-columns: 1fr 24px;
+      align-items: center;
+      cursor: pointer;
+      font-size: 1.05rem;
+    }
+
+    .qa .answer {
+      display: none;
+      padding: 0 20px 20px;
+      color: var(--ink-2);
+      line-height: 1.7;
+    }
+
+    .qa.active .answer {
+      display: block;
+    }
+
+    .qa button span {
+      text-align: right;
+      transition: transform var(--transition);
+      font-size: 1.5rem;
+      line-height: 1;
+    }
+
+    .qa.active button span {
+      transform: rotate(45deg);
+    }
+
+    .contact-cta {
+      text-align: center;
+      margin-top: 80px;
+      padding: 60px 0;
+      background: var(--deep-blue-light);
+      border-radius: var(--radius-2xl);
+      border: 1px solid var(--stroke);
+    }
+
+    .contact-cta h3 {
+      font-size: 1.8rem;
+      margin-bottom: 16px;
+    }
+
+    .contact-cta p {
+      max-width: 600px;
+      margin: 0 auto 24px;
+      color: var(--ink-2);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--deep-blue-light);
+      border-top: 1px solid var(--stroke);
+      margin-top: 80px;
+    }
+
+    .footer-top {
+      padding: 60px 0;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 40px;
+    }
+
+    .foot-brand {
+      display: grid;
+      gap: 16px;
+    }
+
+    .foot-logo {
+      width: 46px;
+      height: 46px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--neon-cyan), var(--electric-purple));
+      box-shadow: var(--glow-cyan);
+    }
+
+    .foot-muted {
+      color: var(--ink-3);
+    }
+
+    .foot-col h6 {
+      margin: 0 0 16px;
+      font-size: 1rem;
+      color: var(--ink-1);
+    }
+
+    .foot-col a {
+      display: block;
+      color: var(--ink-2);
+      padding: 8px 0;
+      transition: color var(--transition);
+    }
+
+    .foot-col a:hover {
+      color: var(--neon-cyan);
+    }
+
+    .newsletter {
+      display: grid;
+      gap: 16px;
+    }
+
+    .newsletter .row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--stroke);
+      padding: 24px 0;
+      color: var(--ink-3);
+      font-size: 0.9rem;
+    }
+
+    .legal {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .legal a {
+      color: var(--ink-2);
+      transition: color var(--transition);
+    }
+
+    .legal a:hover {
+      color: var(--neon-cyan);
+    }
+
+    /* WhatsApp Float Button */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      left: 24px;
+      width: 56px;
+      height: 56px;
+      background: #25D366;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      z-index: 100;
+      transition: all 0.3s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+      background: #128C7E;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 1024px) {
+      .section {
+        padding: 80px 0;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav {
+        display: none;
+      }
+
+      .hamburger {
+        display: grid;
+      }
+
+      .faq-hero {
+        min-height: 50vh;
+        padding: 120px 20px 60px;
+      }
+
+      .faq-hero h1 {
+        font-size: 2.5rem;
+      }
+
+      .faq-categories {
+        margin: 24px 0 40px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .section {
+        padding: 60px 0;
+      }
+
+      .faq-hero h1 {
+        font-size: 2rem;
+      }
+
+      .qa button {
+        padding: 16px;
+        font-size: 1rem;
+      }
+
+      .qa .answer {
+        padding: 0 16px 16px;
+      }
+
+      .contact-cta {
+        padding: 40px 24px;
+      }
+
+      .contact-cta h3 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+ 
+</head>
+
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="header">
+    <div class="bar wrap">
+      <a class="brand" href="index.html" aria-label="NexusAI home">
+        <span class="brand-logo" aria-hidden="true">TS</span>
+        <span class="brand-name">Tech Solutions</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="index.html#process">Process</a>
+        <a href="index.html#cases">Case Studies</a>
+        <a href="faq.html" class="active">FAQ</a>
+        <a href="index.html#contact" class="btn btn-secondary">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        
+      </button>
+    </div>
+    <div class="mobile-panel" id="mobilePanel" aria-hidden="true">
+      <div class="mobile-sheet" id="mobileSheet">
+        <div class="mobile-head">
+          <div class="brand"><span class="brand-logo">TS</span><span class="brand-name">Tech Solutions</span></div>
+        </div>
+        <nav class="mobile-nav" aria-label="Mobile">
+             <a href="index.html">Home</a>
+          <a href="index.html#services">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="index.html#process">Process</a>
+          <a href="index.html#cases">Case Studies</a>
+          <a href="index.html#pricing">Pricing</a>
+          <a href="faq.html">FAQ</a>
+          <a href="index.html#contact" class="btn btn-primary" style="text-align:center">Book a Call</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- FAQ Hero -->
+  <section class="faq-hero">
+    <div class="wrap" id="main">
+      <h1 class="fade-in">Frequently Asked Questions</h1>
+      <p class="fade-in delay-1">Find answers to common questions about our AI solutions, services, and implementation process.</p>
+      <div class="search-container fade-in delay-2">
+    
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Content -->
+  <section class="section">
+    <div class="wrap">
+      <div class="faq-categories">
+        <button class="category-btn active" data-category="all">All Questions</button>
+        <button class="category-btn" data-category="general">General</button>
+        <button class="category-btn" data-category="services">Services</button>
+        <button class="category-btn" data-category="implementation">Implementation</button>
+        <button class="category-btn" data-category="security">Security</button>
+        <button class="category-btn" data-category="pricing">Pricing</button>
+      </div>
+
+      <div class="faq-container">
+        <!-- General Questions -->
+        <div class="faq-section" data-category="general">
+          <h2>General Questions</h2>
+          
+          <div class="qa">
+            <button type="button" aria-expanded="false">
+              What exactly does Tech Solutions do?
+              <span>＋</span>
+            </button>
+            <div class="answer">
+              <p>Tech Solutions specializes in enterprise-grade AI solutions that help businesses automate processes, gain insights from data, and enhance customer experiences. We design, build, and deploy custom AI systems including chatbots, predictive analytics models, document processing automation, and AI-powered content generation tools.</p>
+              <p>Our solutions are tailored to your specific business needs and integrated seamlessly with your existing systems.</p>
+            </div>
+          </div>
+          
+          <div class="qa">
+            <button type="button" aria-expanded="false">
+              How is Tech Solutions different from other AI providers?
+              <span>＋</span>
+            </button>
+            <div class="answer">
+              <p>Three key differentiators:</p>
+              <ol>
+                <li><strong>Enterprise Focus:</strong> We specialize in solutions for established businesses with complex needs, not just startups or simple implementations.</li>
+                <li><strong>Full Implementation:</strong> We don't just provide technology - we ensure successful adoption with change management and training.</li>
+                <li><strong>Measurable Outcomes:</strong> Every project begins with defined success metrics tied to your business goals.</li>
+              </ol>
+            </div>
+          </div>
+          
+          <div class="qa">
+            <button type="button" aria-expanded="false">
+              What industries do you serve?
+              <span>＋</span>
+            </button>
+            <div class="answer">
+              <p>While our solutions are adaptable across sectors, we have particular expertise in:</p>
+              <ul>
+                <li>Financial Services (fraud detection, risk assessment)</li>
+                <li>Healthcare (patient support, documentation)</li>
+                <li>E-commerce (personalization, customer service)</li>
+                <li>Professional Services (document automation, knowledge management)</li>
+                <li>Manufacturing (predictive maintenance, quality control)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Services Questions -->
+        <div class="faq-section" data-category="services">
+          <h2>Our Services</h2>
+          
+          <div class="qa">
+            <button type="button" aria-expanded="false">
+              What types of AI chatbots do you offer?
+              <span>＋</span>
+            </button>
+            <div class="answer">
+              <p>We develop several types of AI chatbots:</p>
+              <ul>
+                <li><strong>Customer Support Bots:</strong> Handle common inquiries 24/7 with human escalation</li>
+                <li><strong>Sales Assistants:</strong> Qualify leads and schedule appointments</li>
+                <li><strong>Internal Knowledge Bots:</strong> Provide instant access to company policies and procedures</li>
+                <li><strong>Transaction Bots:</strong> Process orders, bookings, and simple transactions</li>
+              </ul>
+              <p>All our chatbots include analytics to track performance and continuous improvement features.</p>
+            </div>
+          </div>
+          
+          <div class="qa">
+            <button type="button" aria-expanded="false">
+              Can you integrate with our existing systems?
+              <span>＋</span>
+            </button>
+            <div class="answer">
+              <p>Yes, integration is a core part of our service. We regularly work with:</p>
+              <ul>
+                <li>CRM systems (Salesforce, HubSpot, Zoho)</li>
+                <li>Helpdesk platforms (Zendesk, Freshdesk)</li>
+                <li>ERP systems (SAP, Oracle, Microsoft Dynamics)</li>
+                <li>Custom databases and legacy systems</li>
+                <li>Communication tools (Slack, Teams, WhatsApp)</li>
+              </ul>
+              <p>During discovery, we'll map all necessary integrations and develop appropriate APIs or connectors.</p>
+            </div>
+          </div>
+          
+          <div class="qa">
+            <button type="button" aria-expanded="false">
+              Do you provide ongoing support after implementation?
+              <span>＋</span>
+            </button>
+            <div class="answer">
+              <p>Absolutely. We offer three tiers of ongoing support:</p>
+              <ol>
+                <li><strong>Basic Support:</strong> Email support with 48-hour response for critical issues</li>
+                <li><strong>Standard Support:</strong> 24/5 support with 12-hour response for critical issues</li>
+                <li><strong>Premium Support:</strong> Dedicated account manager and 24/7 support with 4-hour response</li>
+              </ol>
+              <p>All plans include monthly performance reports and quarterly system health checks.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Implementation Questions -->
+        <div class="faq-section" data-category="implementation">
+          <h2>Implementation Process</h2>
+          
+          <div class="qa">
+            <button type="button" aria-expanded="false">
+              How long does a typical implementation take?
+              <span>＋</span>
+            </button>
+            <div class="answer">
+              <p>Implementation timelines vary based on complexity:</p>
+              <ul>
+                <li><strong>Standard Chatbot:</strong> 3-5 weeks</li>
+                <li><strong>Document Processing System:</strong> 4-8 weeks</li>
+                <li><strong>Predictive Analytics Model:</strong> 6-10 weeks</li>
+                <li><strong>Enterprise-wide AI Transformation:</strong> 3-6 months (phased rollout)</li>
+              </ul>
+              <p>We provide a detailed project timeline during the discovery phase and maintain transparent communication throughout.</p>
+            </div>
+          </div>
+          
+          <div class="qa">
+            <button type="button" aria-expanded="false">
+              What does the implementation process look like?
+              <span>＋</span>
+            </button>
+            <div class="answer">
+              <p>Our proven 5-phase process:</p>
+              <ol>
+                <li><strong>Discovery:</strong> Requirements gathering, data audit, and success metric definition</li>
+                <li><strong>Design:</strong> Solution architecture, UX design, and technical specifications</li>
+                <li><strong>Development:</strong> Model training, integration development, and testing</li>
+                <li><strong>Deployment:</strong> Staged rollout with monitoring and optimization</li>
+                <li><strong>Optimization:</strong> Performance review, user feedback incorporation, and scaling</li>
+              </ol>
+            </div>
+          </div>
+          
+          <div class="qa">
+            <button type="button" aria-expanded="false">
+              What kind of data do you need from us?
+              <span>＋</span>
+            </button>
+            <div class="answer">
+              <p>Data requirements depend on the project type:</p>
+              <ul>
+                <li><strong>Chatbots:</strong> Historical customer queries, knowledge base, product info</li>
+                <li><strong>Document Processing:</strong> Sample documents, validation rules</li>
+                <li><strong>Predictive Models:</strong> Historical data with outcomes (sales, conversions, etc.)</li>
+              </ul>
+              <p>We'll provide a detailed data specification document after discovery. All data handling follows strict security protocols.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Security Questions -->
+        <div class="faq-section" data-category="security">
+          <h2>Security & Compliance</h2>
+          
+          <div class="qa">
+            <button type="button" aria-expanded="false">
+              How do you ensure data security?
+              <span>＋</span>
+            </button>
+            <div class="answer">
+              <p>We implement multiple layers of security:</p>
+              <ul>
+                <li><strong>Encryption:</strong> AES-256 for data at rest and TLS 1.3 for data in transit</li>
+                <li><strong>Access Control:</strong> Role-based access with MFA and least-privilege principles</li>
+                <li><strong>Infrastructure:</strong> SOC 2 Type II compliant cloud providers with regular audits</li>
+                <li><strong>Data Handling:</strong> Optional anonymization and strict retention policies</li>
+              </ul>
+              <p>We can sign NDAs and provide security documentation for your compliance teams.</p>
+            </div>
+          </div>
+          
+          <div class="qa">
+            <button type="button" aria-expanded="false">
+              Do you support compliance with regulations like GDPR    or HIPAA?
+            <span>+</span>
+            </button>
+            <div class="answer">
+              <p>Yes, we design solutions with compliance in mind and can help meet requirements for:</p>
+              <ul>
+                <li><strong>GDPR:</strong> Data processing agreements, right to erasure, and EU data residency</li>
+                <li><strong>HIPAA:</strong> BAAs, encryption, and access controls for PHI</li>
+                <li><strong>CCPA:</strong> Consumer rights and data mapping</li>
+                <li><strong>PCI DSS:</strong> Segmentation and data handling for payment information</li>
+              </ul>
+              <p>We work with your legal and compliance teams to document controls and provide audit support.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pricing Questions -->
+        <div class="faq-section" data-category="pricing">
+          <h2>Pricing & Plans</h2>
+          
+          <div class="qa">
+            <button type="button" aria-expanded="false">
+              What's included in your pricing?
+              <span>＋</span>
+            </button>
+            <div class="answer">
+              <p>All plans include:</p>
+              <ul>
+                <li>Solution design and architecture</li>
+                <li>Implementation and integration</li>
+                <li>Testing and quality assurance</li>
+                <li>Initial training and documentation</li>
+                <li>30-day warranty period</li>
+              </ul>
+              <p>Ongoing support, maintenance, and scaling are available as add-ons or through our subscription plans.</p>
+            </div>
+          </div>
+          
+          <div class="qa">
+            <button type="button" aria-expanded="false">
+              Do you offer payment plans?
+              <span>＋</span>
+            </button>
+            <div class="answer">
+              <p>We offer flexible payment options:</p>
+              <ol>
+                <li><strong>Upfront:</strong> 5% discount for full payment at project start</li>
+                <li><strong>Milestone:</strong> 50% at start, 30% at midpoint, 20% at delivery</li>
+                <li><strong>Subscription:</strong> Monthly payments over 12-24 months</li>
+              </ol>
+              <p>Enterprise customers may qualify for custom payment terms.</p>
+            </div>
+          </div>
+          
+          <div class="qa">
+            <button type="button" aria-expanded="false">
+              What if we need to scale up or down?
+              <span>＋</span>
+            </button>
+            <div class="answer">
+              <p>Our pricing scales transparently with usage:</p>
+              <ul>
+                <li><strong>Chatbots:</strong> Based on monthly active users/conversations</li>
+                <li><strong>Document Processing:</strong> Per document/page with volume discounts</li>
+                <li><strong>Predictive Models:</strong> By data volume and refresh frequency</li>
+              </ul>
+              <p>We provide 30-day notice for any pricing changes and never charge for scaling down.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-cta">
+        <h3>Still have questions?</h3>
+        <p>Our AI specialists are ready to discuss your specific needs and provide tailored recommendations.</p>
+        <a href="index.html#contact" class="btn btn-primary">Contact Our Team</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-grid wrap">
+        <div class="foot-brand">
+         <span class="brand-logo" aria-hidden="true">TS</span>
+          <strong>Tech Solutions</strong>
+          <p class="foot-muted">Enterprise AI solutions for automation, analytics, and growth. Built with privacy, security, and performance.</p>
+        </div>
+        <div class="foot-col">
+          <h6>Company</h6>
+          <a href="index.html#services">Services</a>
+          <a href="index.html#process">Process</a>
+          <a href="index.html#cases">Case Studies</a>
+          <a href="index.html#pricing">Pricing</a>
+          <a href="index.html#contact">Contact</a>
+        </div>
+        <div class="foot-col">
+          <h6>Resources</h6>
+          <a href="faq.html">FAQ</a>
+          <a href="#">Security</a>
+          <a href="#">Privacy</a>
+          <a href="#">Status</a>
+        </div>
+      <div class="footer-col">
+                    <h3>Contact</h3>
+              <p><i class="fas fa-map-marker-alt"></i>📍 1103 MARATHON AVE PICKERING, ON, L1X  0L7</p>
+                      <p><i class="fas fa-phone-alt"></i> <a href="tel:+14165551234">📞+1 437-993-7092</a></p>
+                      <p><i class="fas fa-envelope"></i> <a href="mailto:info@mapleleaftax.ca">✉️ trustedsolutionscanada@gmail.com</a></p>
+
+                </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="legal wrap">
+        <div>© <span id="year"></span> Tech Solutions. All rights reserved.</div>
+        <div>Made in Canada • <a href="#">Terms</a> • <a href="#">Privacy</a></div>
+      </div>
+    </div>
+  </footer>
+<a href="https://wa.me/923189669802?text=Hello!%20How%20can%20I%20help%20you%20%3A%29"  class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="currentColor">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+  <script>
+  // Mobile menu toggle
+  const hamburger = document.getElementById('hamburger');
+  const mobilePanel = document.getElementById('mobilePanel');
+  const mobileSheet = document.getElementById('mobileSheet');
+
+  const toggleMobile = () => {
+    const isOpen = hamburger.getAttribute('aria-expanded') === 'true';
+    
+    if (isOpen) {
+      mobileSheet.style.transform = 'translateX(100%)';
+      setTimeout(() => { 
+        mobilePanel.style.display = 'none'; 
+        mobilePanel.setAttribute('aria-hidden', 'true');
+      }, 300);
+    } else {
+      mobilePanel.style.display = 'block';
+      requestAnimationFrame(() => { mobileSheet.style.transform = 'translateX(0)'; });
+      mobilePanel.setAttribute('aria-hidden', 'false');
+    }
+    
+    hamburger.setAttribute('aria-expanded', !isOpen);
+  }
+
+  hamburger.addEventListener('click', toggleMobile);
+  mobilePanel.addEventListener('click', (e) => { 
+    if (e.target === mobilePanel) {
+      toggleMobile();
+    }
+  });
+
+  // FAQ functionality
+  document.querySelectorAll('.qa button').forEach(button => {
+    button.addEventListener('click', () => {
+      const qa = button.parentElement;
+      const isExpanded = button.getAttribute('aria-expanded') === 'true';
+      button.setAttribute('aria-expanded', !isExpanded);
+      qa.classList.toggle('active');
+    });
+  });
+
+  // FAQ category filtering with smooth scroll
+  document.querySelectorAll('.category-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      // Remove active class from all buttons
+      document.querySelectorAll('.category-btn').forEach(b => b.classList.remove('active'));
+      // Add active class to clicked button
+      this.classList.add('active');
+      
+      const category = this.dataset.category;
+      
+      if (category === 'all') {
+        // Show all sections
+        document.querySelectorAll('.faq-section').forEach(section => {
+          section.style.display = 'block';
+        });
+        // Scroll to top of FAQ container
+        document.querySelector('.faq-container').scrollIntoView({
+          behavior: 'smooth'
+        });
+      } else {
+        // Hide all sections first
+        document.querySelectorAll('.faq-section').forEach(section => {
+          section.style.display = 'none';
+        });
+        
+        // Show only the selected category
+        const targetSection = document.querySelector(`.faq-section[data-category="${category}"]`);
+        if (targetSection) {
+          targetSection.style.display = 'block';
+          // Smooth scroll to the section
+          targetSection.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      }
+    });
+  });
+
+  // Set current year in footer
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Smooth scrolling for all anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        target.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start'
+        });
+      }
+    });
+  });
+</script>
+
+
+</body>
+</html>
